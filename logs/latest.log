@@ -1,0 +1,25 @@
+[17:18:54] [ServerMain/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, profilesHost=https://api.mojang.com, name=PROD]
+[17:18:55] [ServerMain/INFO]: Loaded 1470 recipes
+[17:18:55] [ServerMain/INFO]: Loaded 1584 advancements
+[17:18:56] [Server thread/INFO]: Starting minecraft server version 1.21.11
+[17:18:56] [Server thread/INFO]: Loading properties
+[17:18:56] [Server thread/INFO]: Default game type: SURVIVAL
+[17:18:56] [Server thread/INFO]: Generating keypair
+[17:18:56] [Server thread/INFO]: Starting Minecraft server on 192.168.1.124:8023
+[17:18:56] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[17:18:56] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
+[17:18:56] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[17:18:56] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[17:18:56] [Server thread/INFO]: Preparing level "world"
+[17:18:57] [Server thread/INFO]: Loading 0 persistent chunks...
+[17:18:57] [Server thread/INFO]: Time elapsed: 10 ms
+[17:18:57] [Server thread/INFO]: Done (0.214s)! For help, type "help"
+[17:19:56] [Server thread/INFO]: Server empty for 60 seconds, pausing
+[17:24:08] [Server thread/INFO]: luiz_laikovski[/187.23.102.22:39600] logged in with entity id 98 at (488.8722793634299, 59.0, -46.06377894525468)
+[17:24:08] [Server thread/INFO]: luiz_laikovski joined the game
+[17:36:24] [Server thread/WARN]: Mismatch in destroy block pos: is{x=523, y=63, z=-46} is{x=521, y=64, z=-42}
+[17:36:24] [Server thread/WARN]: Mismatch in destroy block pos: is{x=523, y=63, z=-46} is{x=521, y=64, z=-42}
+[17:38:56] [Server thread/WARN]: Mismatch in destroy block pos: is{x=530, y=66, z=-51} is{x=530, y=64, z=-45}
+[18:00:04] [Server thread/INFO]: luiz_laikovski lost connection: Disconnected
+[18:00:04] [Server thread/INFO]: luiz_laikovski left the game
+[18:01:04] [Server thread/INFO]: Server empty for 60 seconds, pausing
